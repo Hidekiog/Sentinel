@@ -106,14 +106,14 @@ Ideias organizadas por prioridade. Nada aqui representa uma promessa de prazo �
 
 ### v1.1 — Robustez
 
-- [ ] Melhorias de compatibilidade com versões recentes do Chrome e Edge.
-- [ ] Correção de caracteres especiais e dead keys na interface.
-- [ ] Aprimoramento do gerenciamento de logs.
-- [ ] Armazenamento local resiliente durante falhas de rede.
-- [ ] Retry com backoff exponencial para operações de rede.
-- [ ] Criptografia robusta para arquivos exportados.
-- [ ] Seletor de dispositivos de áudio para diagnósticos autorizados.
-- [ ] Inventário de downloads do navegador.
+- [~] Melhorias de compatibilidade com versões recentes do Chrome e Edge.
+- [~] Correção de caracteres especiais e dead keys na interface.
+- [~] Aprimoramento do gerenciamento de logs.
+- [~] Armazenamento local resiliente durante falhas de rede.
+- [~] Retry com backoff exponencial para operações de rede.
+- [~] Criptografia robusta para arquivos exportados.
+- [~] Seletor de dispositivos de áudio para diagnósticos autorizados.
+- [~] Inventário de downloads do navegador.
 
 ### v1.2 — Cobertura
 
