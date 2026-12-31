@@ -1,0 +1,3 @@
+# nenhuma dependência obrigatória (100% stdlib)
+# só pro build:
+pyinstaller>=6.0
